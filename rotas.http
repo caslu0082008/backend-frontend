@@ -5,10 +5,10 @@ POST http://localhost:3067/create
 Content-Type: application/json
 
 {
-    "title": "Homem-Aranha: Um Novo Dia",
-    "gender": "Ação / Aventura",
-    "duration": 144,
-    "ageRating": 12
+    "description": "Um jovem descobre que possui poderes extraordinários e precisa enfrentar um grande vilão.",
+    "title": "Homem-Aranha",
+    "gender": "Ação",
+
 }
 
 ###
@@ -19,8 +19,7 @@ PUT http://localhost:3067/update/2
 Content-Type: application/json
 
 {
-    "title": "O Hobbit",
-    "gender": "Comédia Romântica",
-    "duration": 40,
-    "ageRating": 14
+    "description": "Um grupo de heróis se une para salvar o mundo de uma ameaça poderosa.",
+    "title": "Os Vingadores",
+    "gender": "gender",
 }

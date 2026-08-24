@@ -1,5 +1,5 @@
 {
-  "name": "correcao-atv1-3b",
+  "name": "DeployLucasAguiarBarbosa",
   "version": "1.0.0",
   "description": "",
   "main": "server.js",
@@ -13,6 +13,6 @@
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.2.1",
-    "mysql2": "^3.23.3"
+    "mysql2": "^3.24.2"
   }
 }
